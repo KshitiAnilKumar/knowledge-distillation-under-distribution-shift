@@ -56,14 +56,23 @@ The experimental framework consists of:
 
 ## Repository Structure
 
-```text
-knowledge-distillation-under-distribution-shift/
-├── atdl-t-20 (1).ipynb
-├── atdl-t-40 (1).ipynb
-├── Outputs_T-20 (1).zip
-├── Outputs_T-40 (1).zip
-└── README.md
-```
+| File | Description |
+|---|---|
+| `atdl-t-20.ipynb` | Experimental notebook for the T-20 configuration |
+| `atdl-t-40.ipynb` | Experimental notebook for the T-40 configuration |
+| `README.md` | Project documentation |
+
+## Experimental Outputs
+
+The repository contains the experimental notebooks.
+Large output archives and generated artifacts have been
+excluded to maintain a lightweight repository.
+
+## Reproducibility
+
+Review the notebooks for model configurations,
+training procedures, dataset preparation,
+evaluation methods, and experimental analysis.
 
 ## Getting Started
 
